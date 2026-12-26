@@ -5,7 +5,7 @@ description: Gatilho oficial para criar personagens 3D humanoides no Humanoit (l
 
 # `criar-personagem` — Criação de Personagens 3D no Humanoit (MCP → Godot 4.8)
 
-Ative esta skill sempre que o usuário digitar **`criar-personagem`**, **`/criar-personagem`**, ou pedir para criar/ajustar um personagem humanoide 3D no **Humanoit** a partir de imagem(ns) de referência.
+Ative esta skill sempre que o usuário digitar **`criar-personagem`**, **`/criar-personagem`**, ou pedir para criar/ajustar um personagem humanoide 3D no **[Humanoit](https://github.com/azakhary/humanoit)** (open-source, licença MIT) a partir de imagem(ns) de referência.
 
 ---
 

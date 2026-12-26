@@ -82,6 +82,7 @@ Digite **`!comandos`** ou **`!commands`** a qualquer momento para o agente lista
 - **Alternativa gratuita:** pacotes `CC0`/`CC-BY` via `godot-free-assets` (Kenney, itch.io free, OpenGameArt, Freesound).
 
 ### 2. Humanoit MCP — Criação de Personagens 3D Humanoides (Opcional)
+- **Repositório oficial:** **[github.com/azakhary/humanoit](https://github.com/azakhary/humanoit)** *(open-source, licença **MIT** — editor 3D para escultura de corpo/rosto, cabelo por fios, roupas e animação)*.
 - **Para que serve:** modelar o **corpo base limpo (`char_XX_*_base_clean.png`)** e roupas modulares via MCP local, exportando `.glb` para `<projeto>/.assets-downloads/characters/<personagem_id>/`.
 - **Como instalar o fluxo opcional:** adicione ao `mcp_config.json` do seu agente (ajustando `<HUMANOIT_DIR>` para a sua pasta local do Humanoit):
   ```json
@@ -166,4 +167,13 @@ godot-suite-plugin/
     └── ...                     # Core 2D/3D, 27 gêneros, 5 plataformas, QA e migração
 ```
 
-> **Nota sobre licença:** defina e adicione um arquivo `LICENSE` (ex.: `MIT`) na raiz do repositório caso deseje redistribuição aberta formal.
+## 📜 Licença & Avisos de Terceiros
+
+- Este plugin é distribuído sob a **[Apache License 2.0](LICENSE)** (`Copyright 2026 Jean Amaral`).
+- Ferramentas, bibliotecas e modelos opcionais referenciados (Godot Engine, Humanoit, `TRELLIS.2`, `BiRefNet`, `DINOv3`, NVIDIA Kimodo, Meta Llama 3, etc.) seguem suas próprias licenças — veja **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**.
+
+## ☕ Apoie o Projeto
+
+<!-- Quando definir sua plataforma (Ko-fi, Buy Me a Coffee, GitHub Sponsors ou Pix/LivePix), substitua este comentário pelo badge/link oficial. -->
+
+Se este plugin te ajudou a estruturar ou acelerar seu jogo na Godot, deixe uma ⭐ no repositório ou compartilhe com outros devs!
