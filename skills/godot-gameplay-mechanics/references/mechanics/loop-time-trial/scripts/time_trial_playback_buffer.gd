@@ -1,0 +1,61 @@
+class_name TimeTrialPlaybackBuffer
+extends Node
+
+## Handles 2D ghost playback with a jitter buffer for network-streamed data.
+## Ensures smooth playback even if packets arrive out of order or in bursts.
+
+@export var buffer_time: float = 0.5 # Seconds to buffer before starting playback
+@export var ghost_visual: Node2D
+
+var _incoming_buffer: Array[Dictionary] = []
+var _is_playing: bool = false
+var _playback_time: float = 0.0
+var _buffer_filled: bool = false
+
+## Call this whenever a new 2D ghost frame arrives from the network.
+func push_frame(time: float, transform: Transform2D) -> void:
+	_incoming_buffer.append({"t": time, "xform": transform})
+	# Keep buffer sorted by time
+	_incoming_buffer.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return float(a["t"]) < float(b["t"]))
+
+	if not _is_playing and _get_buffer_duration() >= buffer_time:
+		_buffer_filled = true
+		_start_playback()
+
+func _process(delta: float) -> void:
+	if not _is_playing:
+		return
+
+	_playback_time += delta
+	_update_ghost_transform()
+
+func _start_playback() -> void:
+	if _incoming_buffer.is_empty():
+		return
+	_playback_time = float(_incoming_buffer[0]["t"])
+	_is_playing = true
+
+func _update_ghost_transform() -> void:
+	if _incoming_buffer.size() < 2:
+		return
+
+	var frame_a: Dictionary = _incoming_buffer[0]
+	var frame_b: Dictionary = _incoming_buffer[1]
+
+	# Remove old frames that are behind the playback head
+	while _incoming_buffer.size() > 2 and float(_incoming_buffer[1]["t"]) < _playback_time:
+		_incoming_buffer.remove_at(0)
+		frame_a = _incoming_buffer[0]
+		frame_b = _incoming_buffer[1]
+
+	if ghost_visual and float(frame_a["t"]) <= _playback_time:
+		var span: float = float(frame_b["t"]) - float(frame_a["t"])
+		var weight: float = (_playback_time - float(frame_a["t"])) / span if span > 0.0 else 0.0
+		var xform_a: Transform2D = frame_a["xform"]
+		var xform_b: Transform2D = frame_b["xform"]
+		ghost_visual.global_transform = xform_a.interpolate_with(xform_b, weight)
+
+func _get_buffer_duration() -> float:
+	if _incoming_buffer.size() < 2:
+		return 0.0
+	return float(_incoming_buffer[-1]["t"]) - float(_incoming_buffer[0]["t"])

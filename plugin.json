@@ -1,0 +1,17 @@
+{
+  "name": "godot",
+  "displayName": "Godot 2D & 3D Suite",
+  "version": "1.0.0",
+  "repository": "https://github.com/jean-amaral/godot-suite-plugin",
+  "description": "Suite completa para desenvolvimento de jogos e aplicações 2D e 3D no Godot 4.8 Stable — fluxo direto em código/arquivos + Godot CLI headless (`Godot_v4.8_console.exe`) + prints (`godot-agent-vision`), seguindo o pipeline oficial (Entrevista `/grill-me godot-interview` → Bíblias completas .bibles/ com UI/UX, Catálogo Google Flow Nano Banana 3, guia TRELLIS.2 Q8 Kaggle/Colab para props e equipamentos 3D PBR .glb e guia NVIDIA Kimodo 3D Colab → criação de personagens 3D via gatilho `criar-personagem` + Humanoit MCP → referências visuais opcionais em .references/ → Staging universal em .assets-downloads/ com promoção sob demanda para res://assets/ → Construção e validação modular por partes → Auditoria final), GDScript 2.0 estrito, hooks de ciclo de vida, auditores 2D/3D e 65 skills.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "!comandos — Liste todos os comandos, gatilhos e templates disponíveis do plugin Godot",
+    "criar-personagem — Verifique/inicie o Humanoit via MCP e crie um personagem humanoide 3D a partir das imagens de referência",
+    "/grill-me godot-interview — Inicie a entrevista guiada de concepção (estilo, gênero, 2D/3D e personagem completo) para gerar as Bíblias do projeto",
+    "Inicie um novo projeto Godot criando primeiro as Bíblias (.bibles/) completas com história, personagens, cenários, diálogos, puzzles, UI/UX e Catálogo Google Flow",
+    "Audite as bíblias do projeto em .bibles/ para checar coerência, cobertura UI/UX e lacunas de assets antes de implementar",
+    "Pesquise e baixe assets gratuitos P0/P1 alinhados às bíblias para .assets-downloads/ e promova os arquivos otimizados com CREDITS.md",
+    "Construa uma parte fechada por vez (Player -> Inimigo -> Chefe -> Cenário -> UI) direto no código/cenas Godot 4.8 e valide com --check-only + prints"
+  ]
+}
