@@ -1,5 +1,7 @@
 # Godot 2D & 3D Suite Plugin (`v1.0.0`)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J1Z52D6HLV)
+
 Suite completa para desenvolvimento profissional de jogos e aplicações **2D e 3D** na **Godot 4.8 Stable**, com **65 skills especializadas**, **2 subagentes auditores** (`godot-2d-auditor` e `godot-3d-auditor`), **3 hooks automáticos de ciclo de vida** (`hooks.json`), pipeline estruturado de pré-produção (**Bíblias → Referências → Staging Universal → Construção por Partes → Auditoria**) e **fluxos opcionais** para **Google Flow**, **Humanoit (MCP)**, **NVIDIA Kimodo (Colab)** e **`TRELLIS.2` Q8 (Kaggle/Colab)**.
 
 > **Compatibilidade:** alvo principal **Godot `4.8 Stable`** (`GDScript 2.0` com tipagem estática rigorosa e **Jolt Physics 5.6+** no 3D). Para projetos antigos (`1.x`, `2.x`, `3.x` ou `4.0–4.7`), utilize a skill **`godot-version-migration`**.
@@ -174,6 +176,6 @@ godot-suite-plugin/
 
 ## ☕ Apoie o Projeto
 
-<!-- Quando definir sua plataforma (Ko-fi, Buy Me a Coffee, GitHub Sponsors ou Pix/LivePix), substitua este comentário pelo badge/link oficial. -->
+Se este plugin te ajudou a estruturar ou acelerar seu jogo na Godot, deixe uma ⭐ no repositório, compartilhe com outros devs ou pague um café:
 
-Se este plugin te ajudou a estruturar ou acelerar seu jogo na Godot, deixe uma ⭐ no repositório ou compartilhe com outros devs!
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J1Z52D6HLV)
